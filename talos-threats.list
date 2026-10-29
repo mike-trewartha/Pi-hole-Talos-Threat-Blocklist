@@ -1,6 +1,6 @@
 # Pi-Hole-Talos-IOCs
 # Created & Maintained by Mike T
-# Last update: 2026-10-14 14:30:45
+# Last update: 2026-10-29 14:30:44
 # @https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/01/uat-8099-new-persistence-mechanisms-and-regional-focus.json
 google.sneaws.com
 w3c.sneaws.com
@@ -615,3 +615,5 @@ windows-updates-check.ddns.net
 windowsupdate-microsoft-com.servehttp.com
 www-mfa-gov-tm.dynns.com
 yandex-cloud.ddns.me
+# @https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/10/nik-c2-new-ai-enabled-framework.json
+total-sitevv.lol
